@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
-  "id": "codechum-stage2-2024",
+  "id": "codechum-group-stage-2024",
   "order": 10,
-  "title": "2nd Place, Group Stage 2",
+  "title": "2nd Place, Group Stage",
   "event": "CodeChum National Programming Challenge",
   "organizer": "CodeChum",
   "category": "competitive-programming",
   "date": "2024-10",
   "placement": 2,
-  "displayRank": "2nd Place (Stage 2)",
+  "displayRank": "2nd Place (Group Stage)",
   "url": "https://batstate-u.codechum.com/certificates/2648",
   "meta": {}
 }
