@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/certifications.schema.json",
+  "title": "Certification entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "issuer", "date"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "name": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "issuer": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "date": { "$ref": "_defs.schema.json#/$defs/nullableYearMonth" },
+    "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
+    "level": {
+      "description": "Eligibility or certification level key, e.g. professional.",
+      "$ref": "_defs.schema.json#/$defs/slug"
+    },
+    "rating": { "$ref": "_defs.schema.json#/$defs/rating" },
+    "credentialUrl": { "$ref": "_defs.schema.json#/$defs/httpsUrl" },
+    "badge": { "$ref": "_defs.schema.json#/$defs/assetRef" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

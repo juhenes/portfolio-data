@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/leadership.schema.json",
+  "title": "Leadership entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "role", "organization", "startDate", "endDate"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "role": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "organization": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "startDate": { "$ref": "_defs.schema.json#/$defs/yearMonth" },
+    "endDate": { "$ref": "_defs.schema.json#/$defs/nullableYearMonth" },
+    "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
+    "description": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

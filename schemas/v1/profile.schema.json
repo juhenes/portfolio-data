@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/profile.schema.json",
+  "title": "Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "title", "location", "email", "summary", "links"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "name": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "title": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "location": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "country": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "email": { "type": "string", "format": "email" },
+    "phone": {
+      "description": "E.164 phone number.",
+      "type": "string",
+      "pattern": "^\\+[1-9]\\d{7,14}$"
+    },
+    "website": { "$ref": "_defs.schema.json#/$defs/httpsUrl" },
+    "summary": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "gwa": { "type": "number", "exclusiveMinimum": 0 },
+    "gpa": { "$ref": "_defs.schema.json#/$defs/rating" },
+    "cseRating": {
+      "description": "Civil Service Exam rating, in percent.",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "honors": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "interests": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "preferredRoles": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "links": {
+      "type": "array",
+      "items": { "$ref": "_defs.schema.json#/$defs/link" }
+    },
+    "resume": { "$ref": "_defs.schema.json#/$defs/assetRef" },
+    "ogImage": { "$ref": "_defs.schema.json#/$defs/assetRef" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

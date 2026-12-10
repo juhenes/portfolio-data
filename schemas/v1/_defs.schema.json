@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/_defs.schema.json",
+  "title": "Shared v1 definitions",
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "nonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "stringList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/nonEmptyString" }
+    },
+    "yearMonth": {
+      "description": "Calendar month in YYYY-MM form.",
+      "type": "string",
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "nullableYearMonth": {
+      "description": "YYYY-MM, or null when open-ended or not applicable.",
+      "type": ["string", "null"],
+      "pattern": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "displayDate": {
+      "description": "Optional human-readable override for the structured dates.",
+      "$ref": "#/$defs/nonEmptyString"
+    },
+    "httpsUrl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "assetPath": {
+      "description": "Path relative to assets/, rewritten to a CDN URL at build time.",
+      "type": "string",
+      "pattern": "^(?!/)(?!.*\\.\\.)(?!.*//)[a-z0-9][a-z0-9/_-]*\\.[a-z0-9]+$"
+    },
+    "assetRef": {
+      "type": "string",
+      "assetRef": true,
+      "anyOf": [{ "$ref": "#/$defs/httpsUrl" }, { "$ref": "#/$defs/assetPath" }]
+    },
+    "iconKey": {
+      "description": "Semantic icon key resolved by each UI, e.g. github, cpu, shield.",
+      "$ref": "#/$defs/slug"
+    },
+    "order": {
+      "description": "Ascending sort position within a collection.",
+      "type": "number"
+    },
+    "meta": {
+      "description": "Open extension bag for consumer-specific or experimental fields.",
+      "type": "object"
+    },
+    "rating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "scale"],
+      "properties": {
+        "value": { "type": "number", "minimum": 0 },
+        "scale": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "url"],
+      "properties": {
+        "type": {
+          "description": "Semantic link kind, e.g. github, linkedin, source, demo.",
+          "$ref": "#/$defs/slug"
+        },
+        "url": { "$ref": "#/$defs/httpsUrl" },
+        "label": { "$ref": "#/$defs/nonEmptyString" },
+        "icon": { "$ref": "#/$defs/iconKey" },
+        "meta": { "$ref": "#/$defs/meta" }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "src", "alt"],
+      "properties": {
+        "type": {
+          "description": "Renderer key, e.g. image, video, embed.",
+          "$ref": "#/$defs/slug"
+        },
+        "src": { "$ref": "#/$defs/assetRef" },
+        "alt": { "$ref": "#/$defs/nonEmptyString" },
+        "poster": { "$ref": "#/$defs/assetRef" },
+        "caption": { "$ref": "#/$defs/nonEmptyString" },
+        "meta": { "$ref": "#/$defs/meta" }
+      }
+    },
+    "highlight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "detail"],
+      "properties": {
+        "title": { "$ref": "#/$defs/nonEmptyString" },
+        "detail": { "$ref": "#/$defs/nonEmptyString" },
+        "icon": { "$ref": "#/$defs/iconKey" },
+        "meta": { "$ref": "#/$defs/meta" }
+      }
+    }
+  }
+}

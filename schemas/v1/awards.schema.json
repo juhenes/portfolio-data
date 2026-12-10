@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/awards.schema.json",
+  "title": "Award entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "event", "organizer", "category", "date"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "title": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "event": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "organizer": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "category": {
+      "description": "Category key, e.g. cybersecurity, competitive-programming, quiz-bee.",
+      "$ref": "_defs.schema.json#/$defs/slug"
+    },
+    "date": { "$ref": "_defs.schema.json#/$defs/yearMonth" },
+    "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
+    "placement": { "type": "integer", "minimum": 1 },
+    "participants": { "type": "integer", "minimum": 1 },
+    "displayRank": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "url": { "$ref": "_defs.schema.json#/$defs/httpsUrl" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

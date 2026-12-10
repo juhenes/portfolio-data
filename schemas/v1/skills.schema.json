@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/skills.schema.json",
+  "title": "Skill category",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "category", "skills"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "category": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "icon": { "$ref": "_defs.schema.json#/$defs/iconKey" },
+    "skills": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

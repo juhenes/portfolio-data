@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/experience.schema.json",
+  "title": "Experience entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "role", "company", "type", "startDate", "endDate"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "role": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "company": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "type": {
+      "description": "Engagement kind, e.g. internship, freelance, full-time, part-time.",
+      "$ref": "_defs.schema.json#/$defs/slug"
+    },
+    "location": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "startDate": { "$ref": "_defs.schema.json#/$defs/yearMonth" },
+    "endDate": { "$ref": "_defs.schema.json#/$defs/nullableYearMonth" },
+    "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
+    "description": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "technologies": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/projects.schema.json",
+  "title": "Project entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "role",
+    "startDate",
+    "endDate",
+    "summary",
+    "technologies"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "_defs.schema.json#/$defs/slug" },
+    "order": { "$ref": "_defs.schema.json#/$defs/order" },
+    "title": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "role": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "startDate": { "$ref": "_defs.schema.json#/$defs/yearMonth" },
+    "endDate": { "$ref": "_defs.schema.json#/$defs/nullableYearMonth" },
+    "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
+    "summary": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+    "details": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "technologies": { "$ref": "_defs.schema.json#/$defs/stringList" },
+    "links": {
+      "type": "array",
+      "items": { "$ref": "_defs.schema.json#/$defs/link" }
+    },
+    "featured": { "type": "boolean" },
+    "media": {
+      "type": "array",
+      "items": { "$ref": "_defs.schema.json#/$defs/media" }
+    },
+    "highlights": {
+      "type": "array",
+      "items": { "$ref": "_defs.schema.json#/$defs/highlight" }
+    },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  }
+}
