@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/v1/awards.schema.json",
+  "id": "palasscpan-2024",
+  "order": 15,
+  "title": "Grand Finalist",
+  "event": "PalaSSCpan – World Engineering Day",
+  "organizer": "Batangas State University TNEU",
+  "category": "quiz-bee",
+  "date": null,
+  "displayDate": "AY 2023–2024",
+  "displayRank": "Grand Finalist",
+  "meta": {}
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "v1tctf-2025",
-  "order": 8,
+  "order": 9,
   "title": "Placed 29th / 1237",
   "event": "V1t CTF 2025",
   "organizer": "V1t",

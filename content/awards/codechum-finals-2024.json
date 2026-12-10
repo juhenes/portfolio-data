@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "codechum-finals-2024",
-  "order": 10,
+  "order": 11,
   "title": "5th Place, Grand Finals",
   "event": "CodeChum National Programming Challenge",
   "organizer": "CodeChum",

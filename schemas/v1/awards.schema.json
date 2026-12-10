@@ -16,7 +16,7 @@
       "description": "Category key, e.g. cybersecurity, competitive-programming, quiz-bee.",
       "$ref": "_defs.schema.json#/$defs/slug"
     },
-    "date": { "$ref": "_defs.schema.json#/$defs/yearMonth" },
+    "date": { "$ref": "_defs.schema.json#/$defs/nullableYearMonth" },
     "displayDate": { "$ref": "_defs.schema.json#/$defs/displayDate" },
     "placement": { "type": "integer", "minimum": 1 },
     "participants": { "type": "integer", "minimum": 1 },

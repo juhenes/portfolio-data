@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "buckeyectf-2025",
-  "order": 7,
+  "order": 8,
   "title": "Placed 25th / 715",
   "event": "BuckeyeCTF 2025",
   "organizer": "The Ohio State University",

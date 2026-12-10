@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/v1/awards.schema.json",
+  "id": "ctftime-ph-2025",
+  "order": 1,
+  "title": "Rank 3 Philippines",
+  "event": "CTFtime 2025 Official Country Standings",
+  "organizer": "CTFtime",
+  "category": "cybersecurity",
+  "date": null,
+  "displayDate": "2025",
+  "placement": 3,
+  "displayRank": "Rank 3 Philippines",
+  "meta": {}
+}
