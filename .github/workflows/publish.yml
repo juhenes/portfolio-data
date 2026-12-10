@@ -1,0 +1,92 @@
+name: publish
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  CDN_BASE_URL: ${{ vars.CDN_BASE_URL || 'https://data.deogenesmaranan.dev' }}
+  CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT || 'portfolio-data' }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      # sharp/ffmpeg are only needed for local asset optimization.
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - run: pnpm check
+
+      - run: pnpm build
+
+  publish:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - run: pnpm build
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: >-
+            pages deploy dist
+            --project-name=${{ env.CF_PAGES_PROJECT }}
+            --branch=main
+            --commit-hash=${{ github.sha }}
+            --commit-dirty=true
+
+      - name: Trigger UI deploy hooks
+        env:
+          UI_DEPLOY_HOOKS: ${{ secrets.UI_DEPLOY_HOOKS }}
+        run: |
+          hooks=$(printf '%s' "$UI_DEPLOY_HOOKS" | tr ',' '\n' | sed 's/^[[:space:]]*//;s/[[:space:]]*$//' | grep -v '^$' || true)
+          if [ -z "$hooks" ]; then
+            echo "UI_DEPLOY_HOOKS is empty; skipping UI rebuilds."
+            exit 0
+          fi
+
+          failed=0
+          i=0
+          while IFS= read -r url; do
+            i=$((i + 1))
+            echo "::add-mask::$url"
+            if curl -fsS -X POST --retry 3 --retry-all-errors --max-time 30 "$url" > /dev/null; then
+              echo "hook #$i triggered"
+            else
+              echo "::error::hook #$i failed"
+              failed=1
+            fi
+          done <<< "$hooks"
+          exit $failed
