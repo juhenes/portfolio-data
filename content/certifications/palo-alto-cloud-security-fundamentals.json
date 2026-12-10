@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "palo-alto-cloud-security-fundamentals",
+  "order": 4,
+  "name": "Palo Alto Networks Cloud Security Fundamentals",
+  "issuer": "Palo Alto Networks",
+  "date": "2026-11",
+  "meta": {}
+}

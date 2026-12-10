@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "patriotctf-2024",
-  "order": 12,
+  "order": 13,
   "title": "Placed 62nd / 1360",
   "event": "PatriotCTF",
   "organizer": "George Mason University",

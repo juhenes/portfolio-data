@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-cyber-threat-management",
-  "order": 8,
+  "order": 10,
   "name": "Cisco Cyber Threat Management",
   "issuer": "Cisco Networking Academy",
   "date": "2026-05",

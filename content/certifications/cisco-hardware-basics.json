@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-hardware-basics",
-  "order": 10,
+  "order": 12,
   "name": "Cisco Computer Hardware Basics",
   "issuer": "Cisco Networking Academy",
   "date": "2024-07",

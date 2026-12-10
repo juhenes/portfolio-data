@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "asean-dse-2026",
-  "order": 6,
+  "order": 8,
   "name": "ASEAN Data Science Explorers Enablement (SAP Analytics Cloud & SAP Build Apps)",
   "issuer": "ASEAN Foundation, SAP Southeast Asia & Break the Fake Movement",
   "date": "2026-08",

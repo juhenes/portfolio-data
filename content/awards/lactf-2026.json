@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "lactf-2026",
-  "order": 2,
+  "order": 3,
   "title": "Placed 82nd / 955",
   "event": "LA CTF 2026",
   "organizer": "University of California, Los Angeles",

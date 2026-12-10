@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "mongodb-python-developer",
-  "order": 5,
+  "order": 7,
   "name": "MongoDB Python Developer Path",
   "issuer": "MongoDB",
   "date": "2026-09",

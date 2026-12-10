@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "uoftctf-2026",
-  "order": 4,
+  "order": 5,
   "title": "Placed 75th / 1550",
   "event": "UofTCTF 2026",
   "organizer": "University of Toronto",

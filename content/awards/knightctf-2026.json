@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "knightctf-2026",
-  "order": 3,
+  "order": 4,
   "title": "Placed 45th / 890",
   "event": "KnightCTF 2026",
   "organizer": "Knight Squad",

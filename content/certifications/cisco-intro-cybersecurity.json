@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-intro-cybersecurity",
-  "order": 9,
+  "order": 11,
   "name": "Cisco Introduction to Cybersecurity",
   "issuer": "Cisco Networking Academy",
   "date": "2026-02",
