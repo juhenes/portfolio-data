@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "mongodb-python-developer",
+  "order": 5,
+  "name": "MongoDB Python Developer Path",
+  "issuer": "MongoDB",
+  "date": "2026-09",
+  "credentialUrl": "https://learn.mongodb.com/c/9-O4SAiCRxyS2vr9vsvadA",
+  "meta": {
+    "credentialId": "MDBehy5f0bw0u"
+  }
+}

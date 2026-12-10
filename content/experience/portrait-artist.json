@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "portrait-artist",
-  "order": 4,
+  "order": 5,
   "role": "Portrait Artist",
   "company": "Self-Employed / Independent Commissions",
   "type": "freelance",
-  "startDate": "2020-01",
-  "endDate": "2022-12",
-  "displayDate": "2020 – 2022",
+  "startDate": "2020-08",
+  "endDate": "2022-08",
+  "displayDate": "Aug 2020 – Aug 2022",
   "description": [
     "Created custom traditional and digital portraits for clients based on commissioned requests.",
     "Delivered detailed, high-quality artwork with attention to composition, shading, and likeness while handling client orders."

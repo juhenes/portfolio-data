@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-hardware-basics",
-  "order": 6,
+  "order": 10,
   "name": "Cisco Computer Hardware Basics",
   "issuer": "Cisco Networking Academy",
   "date": "2024-07",
-  "credentialUrl": "https://www.credly.com/users/deogenes-gregorio-maranan/badges",
+  "credentialUrl": "https://www.credly.com/badges/723d1b2d-1b22-4bc5-96b9-974ce42c81ae",
   "meta": {}
 }

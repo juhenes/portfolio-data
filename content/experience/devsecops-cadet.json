@@ -1,0 +1,31 @@
+{
+  "$schema": "../../schemas/v1/experience.schema.json",
+  "id": "devsecops-cadet",
+  "order": 1,
+  "role": "DevSecOps Engineer - Cadet",
+  "company": "Confidential",
+  "type": "full-time",
+  "location": "Remote",
+  "startDate": "2026-08",
+  "endDate": null,
+  "displayDate": "Aug 2026 – Present",
+  "description": [
+    "Builds and maintains AWS infrastructure as code (Terraform, Terragrunt), with reusable modules for EKS, databases, registries, encryption, DNS, and certificates.",
+    "Built a build-once, promote-across-environments CI/CD pipeline with commit standards and automated quality checks.",
+    "Runs security scans, triages findings, and ships fixes, including an identity-platform upgrade after a critical-vulnerability check.",
+    "Hardened access and networking with SSO, secret management, network policies, secured deploy/admin access, and an automated zero-trust network connector.",
+    "Set up observability across logs, traces, and metrics, and cut non-production cloud costs with right-sizing and scale-to-zero.",
+    "Contributed to application development."
+  ],
+  "technologies": [
+    "AWS",
+    "Terraform",
+    "Terragrunt",
+    "Kubernetes (EKS)",
+    "Docker",
+    "CI/CD",
+    "SSO",
+    "Observability"
+  ],
+  "meta": {}
+}

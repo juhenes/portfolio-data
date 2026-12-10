@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-cyber-threat-management",
-  "order": 4,
+  "order": 8,
   "name": "Cisco Cyber Threat Management",
   "issuer": "Cisco Networking Academy",
   "date": "2026-05",
-  "credentialUrl": "https://www.credly.com/users/deogenes-gregorio-maranan/badges",
+  "credentialUrl": "https://www.credly.com/badges/03aa8519-b008-486c-aa4e-f615c8599016",
   "meta": {}
 }

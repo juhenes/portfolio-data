@@ -4,6 +4,19 @@
   "order": 8,
   "category": "Tools & DevOps",
   "icon": "terminal",
-  "skills": ["Git", "Linux", "CI/CD", "REST APIs", "Postman", "Webpack"],
+  "skills": [
+    "Git",
+    "Linux",
+    "CI/CD",
+    "REST APIs",
+    "Postman",
+    "Webpack",
+    "AWS",
+    "Terraform",
+    "Terragrunt",
+    "Kubernetes (EKS)",
+    "Okta / SSO",
+    "Observability"
+  ],
   "meta": {}
 }

@@ -1,13 +1,13 @@
 {
   "$schema": "../schemas/v1/profile.schema.json",
   "name": "Deogenes Gregorio S. Maranan",
-  "title": "Software Developer, Game Developer & Cybersecurity Specialist",
+  "title": "DevSecOps Engineer, Software Developer & Cybersecurity Specialist",
   "location": "Diliman, Quezon City",
   "country": "Philippines",
   "email": "maranandeogenes@gmail.com",
   "phone": "+639684970419",
   "website": "https://deogenesmaranan.dev",
-  "summary": "DOST JLSS Scholar and Cum Laude Computer Science graduate with expertise in web application development, game development (Unity2D, Godot), AI & machine learning frameworks (PyTorch, Gemini API), homelab infrastructure, cybersecurity, and competitive programming. Skilled in building responsive software systems, self-hosting homelab environments (Raspberry Pi, Docker, Tailscale, Cloudflare Tunnels, NeoForge Minecraft servers), and digital forensics.",
+  "summary": "DOST JLSS Scholar and Cum Laude Computer Science graduate working as a DevSecOps Engineer (Cadet) on AWS cloud infrastructure, with hands-on experience in Terraform and Terragrunt, CI/CD pipelines, security scanning, and SSO and zero-trust access hardening. Also experienced in full-stack web application development, game development (Unity2D, Godot), AI & machine learning frameworks (PyTorch, Gemini API), cybersecurity and digital forensics, and competitive programming. Skilled in building responsive software systems and self-hosting homelab environments (Raspberry Pi, Docker, Tailscale, Cloudflare Tunnels, NeoForge Minecraft servers).",
   "gwa": 1.4643,
   "gpa": {
     "value": 3.57,
@@ -24,6 +24,8 @@
     "Full-stack software development",
     "Software engineering",
     "Cybersecurity",
+    "DevSecOps",
+    "Cloud infrastructure & security",
     "Digital forensics",
     "Artificial intelligence",
     "Computer vision",
@@ -32,6 +34,8 @@
     "Game development"
   ],
   "preferredRoles": [
+    "DevSecOps engineering",
+    "Cloud infrastructure & security",
     "Full-stack development",
     "Software engineering",
     "Backend or frontend development",

@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "thinkcloudly-aws-cloud",
+  "order": 3,
+  "name": "BOOTCAMP-CPE: AWS CLOUD",
+  "issuer": "Thinkcloudly",
+  "date": "2026-11",
+  "credentialUrl": "https://thinkcloudly.com/cert-verification/?cert=TC-112026-9640GKE-48163",
+  "meta": {
+    "credentialId": "TC-112026-9640GKE-48163"
+  }
+}

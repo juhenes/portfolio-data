@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-junior-cybersecurity-analyst",
-  "order": 3,
+  "order": 7,
   "name": "Cisco Junior Cybersecurity Analyst Career Path",
   "issuer": "Cisco Networking Academy",
   "date": "2026-05",
-  "credentialUrl": "https://www.credly.com/users/deogenes-gregorio-maranan/badges",
+  "credentialUrl": "https://www.credly.com/badges/aed664e5-b990-4785-985f-d6d2f94d25ba",
   "meta": {}
 }

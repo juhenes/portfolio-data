@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "gocreate",
-  "order": 3,
+  "order": 4,
   "role": "Multimedia Specialist",
   "company": "GoCreate – Multimedia Ministry of The Avenue Village",
   "type": "part-time",

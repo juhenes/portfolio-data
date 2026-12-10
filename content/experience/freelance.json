@@ -1,15 +1,15 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "freelance",
-  "order": 1,
+  "order": 2,
   "role": "Freelance Software Developer",
   "company": "Self-Employed / Independent Contracts",
   "type": "freelance",
-  "startDate": "2025-01",
-  "endDate": null,
-  "displayDate": "2025 – Present",
+  "startDate": "2025-08",
+  "endDate": "2026-11",
+  "displayDate": "Aug 2025 – Nov 2026",
   "description": [
-    "Developed and maintained custom software solutions for business modernization, internal tools, and academic capstone projects using FastAPI, Laravel, PHP, and JavaScript.",
+    "Developed and maintained custom software solutions for business modernization, internal tools, and academic capstone projects using FastAPI, Laravel, PHP, Flutter, and JavaScript.",
     "Translated client requirements into application features, workflows, and user interfaces across frontend and backend systems.",
     "Implemented new features, resolved bugs, optimized application performance, and supported deployment and maintenance."
   ],
@@ -18,6 +18,7 @@
     "Laravel",
     "PHP",
     "JavaScript",
+    "Flutter",
     "Python",
     "PostgreSQL",
     "Docker"

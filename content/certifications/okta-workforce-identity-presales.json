@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "okta-workforce-identity-presales",
+  "order": 2,
+  "name": "Okta Workforce Identity Presales Accreditation",
+  "issuer": "Okta",
+  "date": "2026-11",
+  "credentialUrl": "https://www.credly.com/badges/3e5b01d4-0c95-4898-8c25-259a80e703e3",
+  "meta": {}
+}
