@@ -1,0 +1,4 @@
+dist/
+assets/
+assets-src/
+pnpm-lock.yaml
