@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "tools",
+  "order": 8,
+  "category": "Tools & DevOps",
+  "icon": "terminal",
+  "skills": ["Git", "Linux", "CI/CD", "REST APIs", "Postman", "Webpack"],
+  "meta": {}
+}

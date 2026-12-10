@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/v1/leadership.schema.json",
+  "id": "lgtm-cofounder",
+  "order": 1,
+  "role": "Co-Founder",
+  "organization": "Looks Good To Me (LGTM) Community",
+  "startDate": "2026-01",
+  "endDate": null,
+  "displayDate": "2026 – Present",
+  "description": "Co-founded an independent tech community for BatStateU CS/IT students & alumni, organizing technical workshops, projects, and recreational events.",
+  "meta": {}
+}

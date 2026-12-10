@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "gamedev",
+  "order": 4,
+  "category": "Game Development & Engines",
+  "icon": "gamepad",
+  "skills": [
+    "Unity2D",
+    "Godot",
+    "C# (Unity)",
+    "Sprite Animation",
+    "Game State Architecture"
+  ],
+  "meta": {}
+}

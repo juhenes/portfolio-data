@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/v1/experience.schema.json",
+  "id": "caist",
+  "order": 2,
+  "role": "Frontend Developer / UI/UX Designer",
+  "company": "Center for AI and Smart Technologies (CAIST) – Batangas State University",
+  "type": "internship",
+  "startDate": "2025-01",
+  "endDate": "2025-12",
+  "displayDate": "2025",
+  "description": [
+    "Developed responsive Laravel interfaces using Filament, Livewire, and Alpine.js.",
+    "Built reactive UI components and supported feature development and system maintenance for AI & Smart Tech projects.",
+    "Collaborated with a cross-functional team of 15 interns, coordinating tasks, communication, and peer mentoring to deliver features on schedule."
+  ],
+  "technologies": [
+    "Laravel",
+    "Filament",
+    "Livewire",
+    "Alpine.js",
+    "PHP",
+    "TailwindCSS"
+  ],
+  "meta": {}
+}

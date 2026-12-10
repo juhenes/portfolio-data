@@ -1,0 +1,10 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "cisco-ccna-itn",
+  "order": 7,
+  "name": "Cisco CCNA: Introduction to Networks",
+  "issuer": "Cisco Networking Academy",
+  "date": "2024-01",
+  "credentialUrl": "https://www.credly.com/users/deogenes-gregorio-maranan/badges",
+  "meta": {}
+}

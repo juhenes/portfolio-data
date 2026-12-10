@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "concepts",
+  "order": 10,
+  "category": "Core Concepts & Architecture",
+  "icon": "cpu",
+  "skills": [
+    "OOP",
+    "MVC Structure",
+    "Software Testing",
+    "Agile Development",
+    "UI/UX Design",
+    "HCI",
+    "Secure SDLC",
+    "Real-Time Systems"
+  ],
+  "meta": {}
+}

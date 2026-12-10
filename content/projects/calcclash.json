@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schemas/v1/projects.schema.json",
+  "id": "calcclash",
+  "order": 4,
+  "title": "CalcClash",
+  "role": "Sole Developer",
+  "startDate": "2025-01",
+  "endDate": "2025-04",
+  "summary": "Mobile math-based card game with custom game mechanics, interactive animations, and responsive UI/UX design.",
+  "details": [
+    "Developed a mobile math-based 2D card battle game in Unity with custom game mechanics and animation state machines.",
+    "Engineered interactive math puzzles, dynamic card deck management, and smooth touch-based UI/UX controls.",
+    "Implemented responsive UI scaling and mobile performance optimizations across various device resolutions."
+  ],
+  "technologies": ["C#", "Unity2D"],
+  "links": [
+    {
+      "type": "source",
+      "url": "https://github.com/juhenes/CalcClash",
+      "label": "Source Code",
+      "icon": "github"
+    }
+  ],
+  "featured": true,
+  "meta": {}
+}

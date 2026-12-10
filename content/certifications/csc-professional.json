@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/v1/certifications.schema.json",
+  "id": "csc-professional",
+  "order": 1,
+  "name": "Civil Service Eligibility (Professional)",
+  "issuer": "Civil Service Commission (CSC)",
+  "date": null,
+  "displayDate": "Professional Level",
+  "level": "professional",
+  "rating": {
+    "value": 90.96,
+    "scale": 100
+  },
+  "meta": {}
+}

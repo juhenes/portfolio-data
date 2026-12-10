@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/v1/awards.schema.json",
+  "id": "knightctf-2026",
+  "order": 3,
+  "title": "Placed 45th / 890",
+  "event": "KnightCTF 2026",
+  "organizer": "Knight Squad",
+  "category": "cybersecurity",
+  "date": "2026-01",
+  "placement": 45,
+  "participants": 890,
+  "displayRank": "45th / 890",
+  "meta": {}
+}

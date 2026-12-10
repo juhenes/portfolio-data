@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/v1/projects.schema.json",
+  "id": "the-avenue",
+  "order": 1,
+  "title": "The Avenue",
+  "role": "Sole Developer",
+  "startDate": "2026-06",
+  "endDate": "2026-07",
+  "summary": "Cross-platform Flutter application for church event and birthday reminders featuring real-time FCM notifications.",
+  "details": [
+    "Developed a cross-platform Flutter application for web and mobile devices.",
+    "Designed a reminder system for church events, birthdays, and other important dates.",
+    "Integrated Firebase for data storage, synchronization, and backend services.",
+    "Implemented real-time notifications and reminders to keep users informed of upcoming events and celebrations.",
+    "Built the application as an initial prototype for a future church management system."
+  ],
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "Firebase Cloud Messaging (FCM)"
+  ],
+  "links": [
+    {
+      "type": "source",
+      "url": "https://github.com/juhenes/the_avenue",
+      "label": "Source Code",
+      "icon": "github"
+    }
+  ],
+  "featured": true,
+  "media": [
+    {
+      "type": "image",
+      "src": "images/projects/the-avenue.webp",
+      "alt": "The Avenue Mobile Interface Preview",
+      "caption": "The Avenue Application Mockup"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Framework",
+      "detail": "Cross-Platform Flutter & Dart",
+      "icon": "flutter"
+    },
+    {
+      "title": "Push Reminders",
+      "detail": "Firebase Cloud Messaging (FCM)",
+      "icon": "bell"
+    },
+    {
+      "title": "Management",
+      "detail": "Events & Birthdays Hub",
+      "icon": "calendar"
+    }
+  ],
+  "meta": {}
+}

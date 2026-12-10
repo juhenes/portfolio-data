@@ -1,0 +1,17 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "ai",
+  "order": 3,
+  "category": "AI & Machine Learning",
+  "icon": "cpu",
+  "skills": [
+    "PyTorch",
+    "Swin Transformer",
+    "EfficientNet",
+    "CNN Architectures",
+    "timm Framework",
+    "Google Gemini API",
+    "Image Forgery Localization"
+  ],
+  "meta": {}
+}

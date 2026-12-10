@@ -1,0 +1,16 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "security",
+  "order": 6,
+  "category": "Cybersecurity & Digital Forensics",
+  "icon": "shield",
+  "skills": [
+    "Wireshark",
+    "SleuthKit",
+    "File Signature Analysis",
+    "Steganography",
+    "Log Analysis",
+    "Vulnerability Assessment"
+  ],
+  "meta": {}
+}

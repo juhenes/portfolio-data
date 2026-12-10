@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schemas/v1/projects.schema.json",
+  "id": "ngiml",
+  "order": 2,
+  "title": "Noise Guided Image Manipulation Localization (NGIML)",
+  "role": "Sole Developer",
+  "startDate": "2025-12",
+  "endDate": "2026-04",
+  "summary": "Hybrid CNN-Transformer framework for image forgery localization using EfficientNet-B0, Swin Transformer, and forensic noise features.",
+  "details": [
+    "Developed a hybrid CNN-Transformer neural network architecture for pixel-level image forgery localization.",
+    "Combined EfficientNet-B0 and Swin Transformer backbones to extract both local low-level and global semantic features.",
+    "Integrated Steganalysis Rich Model (SRM) forensic noise filters to detect high-frequency manipulation artifacts.",
+    "Evaluated model performance using PyTorch and timm frameworks across standard image forensics benchmark datasets."
+  ],
+  "technologies": ["Python", "PyTorch", "timm", "Pandas", "NumPy"],
+  "links": [
+    {
+      "type": "source",
+      "url": "https://github.com/juhenes/ngiml",
+      "label": "Source Code",
+      "icon": "github"
+    },
+    {
+      "type": "demo",
+      "url": "https://colab.research.google.com/github/juhenes/ngiml-infer/blob/main/infer.ipynb",
+      "label": "Try on Google Colab",
+      "icon": "colab"
+    }
+  ],
+  "featured": true,
+  "media": [
+    {
+      "type": "image",
+      "src": "images/projects/ngiml.webp",
+      "alt": "NGIML Architecture & Detection Output",
+      "caption": "NGIML Architecture"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "Backbone",
+      "detail": "EfficientNet-B0 + Swin",
+      "icon": "cpu"
+    },
+    {
+      "title": "Noise Filtering",
+      "detail": "Steganalysis Rich Model (SRM)",
+      "icon": "layers"
+    },
+    {
+      "title": "Framework",
+      "detail": "PyTorch & timm",
+      "icon": "pytorch"
+    }
+  ],
+  "meta": {}
+}

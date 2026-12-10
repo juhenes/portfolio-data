@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/v1/profile.schema.json",
+  "name": "Deogenes Gregorio S. Maranan",
+  "title": "Software Developer, Game Developer & Cybersecurity Specialist",
+  "location": "Diliman, Quezon City",
+  "country": "Philippines",
+  "email": "maranandeogenes@gmail.com",
+  "phone": "+639684970419",
+  "website": "https://deogenesmaranan.dev",
+  "summary": "DOST JLSS Scholar and Cum Laude Computer Science graduate with expertise in web application development, game development (Unity2D, Godot), AI & machine learning frameworks (PyTorch, Gemini API), homelab infrastructure, cybersecurity, and competitive programming. Skilled in building responsive software systems, self-hosting homelab environments (Raspberry Pi, Docker, Tailscale, Cloudflare Tunnels, NeoForge Minecraft servers), and digital forensics.",
+  "gwa": 1.4643,
+  "gpa": {
+    "value": 3.57,
+    "scale": 4
+  },
+  "cseRating": 90.96,
+  "honors": [
+    "Civil Service Professional Eligible (90.96% Rating)",
+    "DOST JLSS Scholar",
+    "Cum Laude (GWA: 1.4643 / 3.57 out of 4.00)",
+    "Top 3 Philippines on CTFtime (2025)"
+  ],
+  "interests": [
+    "Full-stack software development",
+    "Software engineering",
+    "Cybersecurity",
+    "Digital forensics",
+    "Artificial intelligence",
+    "Computer vision",
+    "AI-powered applications",
+    "Competitive programming",
+    "Game development"
+  ],
+  "preferredRoles": [
+    "Full-stack development",
+    "Software engineering",
+    "Backend or frontend development",
+    "Artificial intelligence and machine learning",
+    "Computer vision",
+    "Cybersecurity",
+    "Digital forensics",
+    "Security engineering"
+  ],
+  "links": [
+    {
+      "type": "github",
+      "url": "https://github.com/juhenes",
+      "label": "GitHub",
+      "icon": "github"
+    },
+    {
+      "type": "linkedin",
+      "url": "https://linkedin.com/in/deogenesmaranan",
+      "label": "LinkedIn",
+      "icon": "linkedin"
+    },
+    {
+      "type": "leetcode",
+      "url": "https://leetcode.com/u/juhenes/",
+      "label": "LeetCode",
+      "icon": "leetcode"
+    },
+    {
+      "type": "ctftime",
+      "url": "https://ctftime.org/user/194539",
+      "label": "CTFtime",
+      "icon": "flag"
+    }
+  ],
+  "resume": "documents/resume.pdf",
+  "ogImage": "og/og-image.png",
+  "meta": {}
+}

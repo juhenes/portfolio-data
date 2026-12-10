@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/v1/projects.schema.json",
+  "id": "chatmirage",
+  "order": 3,
+  "title": "ChatMirage",
+  "role": "Sole Developer",
+  "startDate": "2025-11",
+  "endDate": "2025-12",
+  "summary": "Real-time anonymous chat application pairing users with human participants or AI personas powered by Google Gemini API.",
+  "details": [
+    "Developed a real-time anonymous chat application that paired users with either human participants or AI personas.",
+    "Integrated Google Gemini API to generate lightweight, randomized AI personalities and conversational responses.",
+    "Implemented Socket.io-based matchmaking, messaging, typing indicators, session handling, and AI fallback.",
+    "Built a Turing-test-style guessing system that tracked Human vs. AI predictions using confusion-matrix statistics."
+  ],
+  "technologies": [
+    "Node.js",
+    "Express.js",
+    "Socket.io",
+    "JavaScript",
+    "Tailwind CSS",
+    "Google Gemini API"
+  ],
+  "links": [
+    {
+      "type": "source",
+      "url": "https://github.com/juhenes/ChatMirage",
+      "label": "Source Code",
+      "icon": "github"
+    }
+  ],
+  "featured": true,
+  "meta": {}
+}

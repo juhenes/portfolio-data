@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/v1/experience.schema.json",
+  "id": "gocreate",
+  "order": 3,
+  "role": "Multimedia Specialist",
+  "company": "GoCreate – Multimedia Ministry of The Avenue Village",
+  "type": "part-time",
+  "startDate": "2022-01",
+  "endDate": "2022-12",
+  "displayDate": "2022",
+  "description": [
+    "Edited promotional and event videos, designed publicity materials (pubmats), and created presentation decks (PPTs).",
+    "Operated and managed live projection software (ProPresenter) and media displays for live services and events."
+  ],
+  "technologies": [
+    "ProPresenter",
+    "Video Editing",
+    "Graphic Design (Pubmats)",
+    "Presentation Design",
+    "Live Production"
+  ],
+  "meta": {}
+}

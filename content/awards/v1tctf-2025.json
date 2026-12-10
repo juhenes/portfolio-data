@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/v1/awards.schema.json",
+  "id": "v1tctf-2025",
+  "order": 7,
+  "title": "Placed 29th / 1237",
+  "event": "V1t CTF 2025",
+  "organizer": "V1t",
+  "category": "cybersecurity",
+  "date": "2025-10",
+  "placement": 29,
+  "participants": 1237,
+  "displayRank": "29th / 1237",
+  "meta": {}
+}

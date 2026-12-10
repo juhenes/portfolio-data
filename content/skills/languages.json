@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "languages",
+  "order": 1,
+  "category": "Languages",
+  "icon": "code",
+  "skills": ["C#", "Python", "Java", "JavaScript", "PHP", "Dart"],
+  "meta": {}
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "design",
+  "order": 9,
+  "category": "Design & Productivity",
+  "icon": "figma",
+  "skills": [
+    "Figma",
+    "Adobe Creative Suite",
+    "Canva",
+    "ProPresenter",
+    "Microsoft Office"
+  ],
+  "meta": {}
+}

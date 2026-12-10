@@ -1,0 +1,9 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "databases",
+  "order": 7,
+  "category": "Databases",
+  "icon": "database",
+  "skills": ["PostgreSQL", "MySQL", "SQLite", "Firebase", "MongoDB"],
+  "meta": {}
+}

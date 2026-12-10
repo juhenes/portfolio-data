@@ -1,0 +1,13 @@
+{
+  "$schema": "../../schemas/v1/awards.schema.json",
+  "id": "technofusion-2026",
+  "order": 1,
+  "title": "2nd Place",
+  "event": "Technofusion CTF Challenge",
+  "organizer": "Batangas State University TNEU",
+  "category": "cybersecurity",
+  "date": "2026-04",
+  "placement": 2,
+  "displayRank": "2nd Place",
+  "meta": {}
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schemas/v1/education.schema.json",
+  "id": "batstateu",
+  "order": 1,
+  "institution": "Batangas State University – The National Engineering University",
+  "degree": "Bachelor of Science in Computer Science",
+  "startDate": "2022-01",
+  "endDate": "2026-12",
+  "displayDate": "2022 – 2026",
+  "honors": [
+    "ABET Accredited Program (CAC of ABET)",
+    "DOST JLSS Scholar (Junior Level Science Scholarship)",
+    "Cum Laude (GWA: 1.4643 / 3.57 out of 4.00)"
+  ],
+  "details": [
+    "BS Computer Science program accredited by the Computing Accreditation Commission (CAC) of ABET",
+    "Maintained high academic standard with GWA of 1.4643 (3.57/4.00) (Cum Laude honors)",
+    "Awarded prestigious DOST JLSS Scholarship for STEM excellence"
+  ],
+  "meta": {}
+}

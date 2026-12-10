@@ -1,0 +1,12 @@
+{
+  "$schema": "../../schemas/v1/leadership.schema.json",
+  "id": "script-2024",
+  "order": 3,
+  "role": "Head of Cyber Security",
+  "organization": "Student Coders for Resourceful and Innovative Programming Techniques (SCRIPT)",
+  "startDate": "2024-08",
+  "endDate": "2025-05",
+  "displayDate": "AY 2024 – 2025",
+  "description": "Led cybersecurity workshops, CTF training, and technical mentorship for student developers.",
+  "meta": {}
+}

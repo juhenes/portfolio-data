@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schemas/v1/skills.schema.json",
+  "id": "frameworks",
+  "order": 2,
+  "category": "Frameworks & Platforms",
+  "icon": "layers",
+  "skills": [
+    "Laravel",
+    "React",
+    "FastAPI",
+    "Flask",
+    "Express.js",
+    "ASP.NET",
+    "Android (Java)",
+    "Flutter",
+    "WinForms"
+  ],
+  "meta": {}
+}
