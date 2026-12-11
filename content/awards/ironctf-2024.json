@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "ironctf-2024",
-  "order": 13,
   "title": "Placed 39th / 1033",
   "event": "IronCTF",
   "organizer": "1nf1n1ty and SASTRA University",

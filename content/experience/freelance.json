@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "freelance",
-  "order": 2,
   "role": "Freelance Software Developer",
   "company": "Self-Employed / Independent Contracts",
   "type": "freelance",

@@ -31,6 +31,37 @@ export function displayDate(item) {
   return formatYearMonth(item.date);
 }
 
-/** Sort key used for "most recent first" ordering. */
-export const sortDate = (item) =>
-  item.endDate === null ? '9999-12' : (item.startDate ?? item.date ?? '');
+const ONGOING = '9999-99';
+const UNKNOWN = '0000-00';
+
+// Latest 4-digit year in a displayDate, as YYYY-12 ("AY 2023–2024" -> "2024-12").
+function displayYearKey(item) {
+  const years = String(item.displayDate ?? '').match(/\b(?:19|20)\d{2}\b/g);
+  return years ? `${Math.max(...years.map(Number))}-12` : UNKNOWN;
+}
+
+const desc = (a, b) => (a === b ? 0 : a < b ? 1 : -1);
+const orderOf = (item) =>
+  Number.isFinite(item.order) ? item.order : Number.POSITIVE_INFINITY;
+const tieBreak = (a, b) => orderOf(a) - orderOf(b) || a.id.localeCompare(b.id);
+
+const byRange = (a, b) =>
+  desc(a.endDate ?? ONGOING, b.endDate ?? ONGOING) ||
+  desc(a.startDate ?? UNKNOWN, b.startDate ?? UNKNOWN) ||
+  tieBreak(a, b);
+
+const byDate = (a, b) =>
+  desc(a.date ?? displayYearKey(a), b.date ?? displayYearKey(b)) ||
+  tieBreak(a, b);
+
+/**
+ * Comparator for a collection: newest-first for dated items (ranges by
+ * endDate then startDate, ongoing first; single dates by date or the latest
+ * year in displayDate), explicit order for undated items; ties fall back to
+ * order, then id.
+ */
+export function collectionComparator(items) {
+  if (items.some((item) => 'startDate' in item)) return byRange;
+  if (items.some((item) => 'date' in item)) return byDate;
+  return tieBreak;
+}

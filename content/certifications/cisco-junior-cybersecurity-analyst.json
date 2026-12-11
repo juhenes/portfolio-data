@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "cisco-junior-cybersecurity-analyst",
-  "order": 9,
   "name": "Cisco Junior Cybersecurity Analyst Career Path",
   "issuer": "Cisco Networking Academy",
   "date": "2026-05",

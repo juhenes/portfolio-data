@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "portrait-artist",
-  "order": 5,
   "role": "Portrait Artist",
   "company": "Self-Employed / Independent Commissions",
   "type": "freelance",

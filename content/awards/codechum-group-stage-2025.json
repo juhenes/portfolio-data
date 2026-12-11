@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "codechum-group-stage-2025",
-  "order": 7,
   "title": "2nd Place, Group Stage",
   "event": "CodeChum National Programming Challenge",
   "organizer": "CodeChum",

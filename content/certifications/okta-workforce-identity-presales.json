@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "okta-workforce-identity-presales",
-  "order": 2,
   "name": "Okta Workforce Identity Presales Accreditation",
   "issuer": "Okta",
   "date": "2026-11",

@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "palo-alto-secops-fundamentals",
-  "order": 3,
   "name": "Palo Alto Networks Security Operations Fundamentals",
   "issuer": "Palo Alto Networks",
   "date": "2026-11",

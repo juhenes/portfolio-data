@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/projects.schema.json",
   "id": "the-avenue",
-  "order": 1,
   "title": "The Avenue",
   "role": "Sole Developer",
   "startDate": "2026-06",

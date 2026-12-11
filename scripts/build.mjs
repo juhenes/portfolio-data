@@ -24,7 +24,7 @@ import {
   cdnBaseUrl,
   resumeSource,
 } from './lib/config.mjs';
-import { sortDate } from './lib/dates.mjs';
+import { collectionComparator } from './lib/dates.mjs';
 import { ROOT, listFiles, toPosix } from './lib/fs.mjs';
 import { renderLlms } from './lib/llms.mjs';
 import { buildResume } from './lib/resume.mjs';
@@ -40,16 +40,6 @@ function setPointer(target, pointer, value) {
   const last = keys.pop();
   const parent = keys.reduce((node, key) => node[key], target);
   parent[last] = value;
-}
-
-function compareItems(a, b) {
-  const oa = a.order ?? Infinity;
-  const ob = b.order ?? Infinity;
-  if (oa !== ob) return oa - ob;
-  const da = sortDate(a);
-  const db = sortDate(b);
-  if (da !== db) return da < db ? 1 : -1;
-  return a.id.localeCompare(b.id);
 }
 
 const exists = (file) =>
@@ -96,8 +86,14 @@ function assembleData(units, documents, assetUrls) {
   const data = {};
   for (const unit of units) {
     const items = byUnit.get(unit.name);
-    data[unit.name] =
-      unit.kind === 'singleton' ? items[0] : items.sort(compareItems);
+    if (unit.kind === 'singleton') {
+      data[unit.name] = items[0];
+      continue;
+    }
+    // Emit sequential 1-based order so consumers sorting by order get this one.
+    data[unit.name] = items
+      .sort(collectionComparator(items))
+      .map((item, i) => ({ ...item, order: i + 1 }));
   }
   return data;
 }

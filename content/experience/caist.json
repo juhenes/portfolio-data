@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "caist",
-  "order": 3,
   "role": "Frontend Developer / UI/UX Designer",
   "company": "Center for AI and Smart Technologies (CAIST) – Batangas State University",
   "type": "internship",

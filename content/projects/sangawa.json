@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/projects.schema.json",
   "id": "sangawa",
-  "order": 5,
   "title": "SanGawa",
   "role": "Full Stack Contributor",
   "startDate": "2024-09",

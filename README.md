@@ -48,7 +48,7 @@ pnpm resume:diff # page-count check + text/position diff and PNGs vs the referen
 
 ## Conventions
 
-- **Adding an entry:** create `content/<collection>/<slug>.json`. `id` must equal `<slug>`. Optional `order` sorts ascending; otherwise newest first.
+- **Adding an entry:** create `content/<collection>/<slug>.json`. `id` must equal `<slug>`. Dated collections are sorted newest first at build time (ongoing `endDate: null` first, then latest `endDate`/`startDate`; single-date items by `date`, or the latest year in `displayDate` when `date` is `null`). Optional `order` only breaks same-date ties; `skills` sorts by its required `order`. The build emits sequential `order` (1..N) in `dist/`.
 - **Adding a collection:** create `content/<name>/` and `schemas/v1/<name>.schema.json`. No script changes; it appears in `portfolio.json`, `/v1/<name>.json`, the manifest, and `llms.txt` (generic section unless a renderer is added in `scripts/lib/llms.mjs`).
 - **Schema evolution:** `v1` is additive only (new optional fields). Breaking changes go in `schemas/v2/`. Every item accepts a free-form `meta: {}` for extensions.
 - **Raw values:** full `https://` URLs; `startDate`/`endDate` as `YYYY-MM` (`endDate: null` means present) with optional `displayDate`; numeric ratings (`{ "value": 90.96, "scale": 100 }`); semantic `icon` keys (`github`, `cpu`, `shield`, ...) mapped to icon sets by each UI; E.164 phone numbers.

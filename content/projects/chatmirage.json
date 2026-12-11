@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/projects.schema.json",
   "id": "chatmirage",
-  "order": 3,
   "title": "ChatMirage",
   "role": "Sole Developer",
   "startDate": "2025-11",

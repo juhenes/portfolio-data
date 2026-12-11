@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/projects.schema.json",
   "id": "ngiml",
-  "order": 2,
   "title": "Noise Guided Image Manipulation Localization (NGIML)",
   "role": "Sole Developer",
   "startDate": "2025-12",

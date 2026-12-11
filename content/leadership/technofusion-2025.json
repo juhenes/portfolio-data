@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/leadership.schema.json",
   "id": "technofusion-2025",
-  "order": 2,
   "role": "Co-Head and Challenge Author",
   "organization": "TechnoFusion Capture the Flag Challenge",
   "startDate": "2025-04",

@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "educative-software-design-patterns",
-  "order": 6,
   "name": "Software Design Patterns: Best Practices for Software Developers",
   "issuer": "Educative",
   "date": "2026-09",

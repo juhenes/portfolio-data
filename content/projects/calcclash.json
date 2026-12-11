@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/projects.schema.json",
   "id": "calcclash",
-  "order": 4,
   "title": "CalcClash",
   "role": "Sole Developer",
   "startDate": "2025-01",

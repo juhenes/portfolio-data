@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/awards.schema.json",
   "id": "deadface-2025",
-  "order": 10,
   "title": "Placed 48th / 787",
   "event": "DEADFACE CTF 2025",
   "organizer": "Cyber Hacktics",

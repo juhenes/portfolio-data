@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/certifications.schema.json",
   "id": "csc-professional",
-  "order": 1,
   "name": "Civil Service Eligibility (Professional)",
   "issuer": "Civil Service Commission (CSC)",
   "date": "2025-11",

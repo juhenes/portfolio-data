@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/education.schema.json",
   "id": "batstateu",
-  "order": 1,
   "institution": "Batangas State University – The National Engineering University",
   "degree": "Bachelor of Science in Computer Science",
   "startDate": "2022-08",

@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/leadership.schema.json",
   "id": "lgtm-cofounder",
-  "order": 1,
   "role": "Co-Founder",
   "organization": "Looks Good To Me (LGTM) Community",
   "startDate": "2026-01",

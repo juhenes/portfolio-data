@@ -4,7 +4,7 @@
   "title": "Skill category",
   "type": "object",
   "additionalProperties": false,
-  "required": ["id", "category", "skills"],
+  "required": ["id", "order", "category", "skills"],
   "properties": {
     "$schema": { "type": "string" },
     "id": { "$ref": "_defs.schema.json#/$defs/slug" },

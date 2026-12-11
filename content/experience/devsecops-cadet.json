@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/experience.schema.json",
   "id": "devsecops-cadet",
-  "order": 1,
   "role": "DevSecOps Engineer - Cadet",
   "company": "Confidential",
   "type": "full-time",

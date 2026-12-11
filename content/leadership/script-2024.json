@@ -1,7 +1,6 @@
 {
   "$schema": "../../schemas/v1/leadership.schema.json",
   "id": "script-2024",
-  "order": 3,
   "role": "Head of Cyber Security",
   "organization": "Student Coders for Resourceful and Innovative Programming Techniques (SCRIPT)",
   "startDate": "2024-08",
