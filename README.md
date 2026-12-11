@@ -32,7 +32,7 @@ pnpm resume:diff # page-count check + text/position diff and PNGs vs the referen
 
 `CDN_BASE_URL` overrides the default `https://data.deogenesmaranan.dev`.
 
-`RESUME_SOURCE=reference` (default) publishes `assets/documents/resume.pdf`; `RESUME_SOURCE=generated` builds the Typst resume and publishes it in its place. Resume builds use only `fonts/` and `SOURCE_DATE_EPOCH` (default: last commit time), so output is byte-identical across machines. `pnpm resume:diff` needs poppler-utils.
+`RESUME_SOURCE=generated` (default) builds the Typst resume and publishes it in place of `assets/documents/resume.pdf`; `RESUME_SOURCE=reference` publishes the committed `assets/documents/resume.pdf` as is. Resume builds use only `fonts/` and `SOURCE_DATE_EPOCH` (default: last commit time), so output is byte-identical across machines. `pnpm resume:diff` needs poppler-utils.
 
 ## Output
 

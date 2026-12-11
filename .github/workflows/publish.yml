@@ -16,7 +16,7 @@ concurrency:
 env:
   CDN_BASE_URL: ${{ vars.CDN_BASE_URL || 'https://data.deogenesmaranan.dev' }}
   CF_PAGES_PROJECT: ${{ vars.CF_PAGES_PROJECT || 'portfolio-data' }}
-  RESUME_SOURCE: ${{ vars.RESUME_SOURCE || 'reference' }}
+  RESUME_SOURCE: ${{ vars.RESUME_SOURCE || 'generated' }}
 
 jobs:
   validate:

@@ -101,6 +101,23 @@
   ],
   "projects": [
     {
+      "ref": "swarm",
+      "override": {
+        "technologies": [
+          "Flutter",
+          "React",
+          "Supabase",
+          "PostgreSQL",
+          "PostGIS",
+          "Terraform"
+        ],
+        "bullets": [
+          "Developed a municipality-configurable waste collection platform with Flutter mobile and React web applications on Supabase.",
+          "Implemented live truck tracking, driver collection workflows, and OpenRouteService routing, with PostGIS service areas and routes."
+        ]
+      }
+    },
+    {
       "ref": "the-avenue",
       "override": {
         "technologies": [
@@ -117,7 +134,14 @@
       "ref": "sangawa",
       "override": { "technologies": ["Java", "Firebase", "Google APIs"] }
     },
-    { "ref": "kainmunity" }
+    {
+      "ref": "kainmunity",
+      "override": {
+        "bullets": [
+          "Developed a C# ASP.NET and WinForms application for food waste reduction, resource sharing, and donor-recipient coordination."
+        ]
+      }
+    }
   ],
   "awards": [
     {

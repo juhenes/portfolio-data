@@ -108,7 +108,13 @@
             "type": "object",
             "additionalProperties": false,
             "properties": {
-              "technologies": { "$ref": "_defs.schema.json#/$defs/stringList" }
+              "technologies": { "$ref": "_defs.schema.json#/$defs/stringList" },
+              "bullets": {
+                "description": "Condensed resume bullets; defaults to details.",
+                "type": "array",
+                "$ref": "#/$defs/richList",
+                "minItems": 1
+              }
             }
           }
         }

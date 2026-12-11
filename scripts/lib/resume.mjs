@@ -85,7 +85,7 @@ const sections = {
   projects: (p, o) => ({
     title: p.title,
     technologies: (o.technologies ?? p.technologies).join(', '),
-    bullets: p.details ?? [],
+    bullets: o.bullets ?? p.details ?? [],
   }),
 
   awards: (a, o) => {

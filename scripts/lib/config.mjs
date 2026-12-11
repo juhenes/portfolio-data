@@ -32,10 +32,10 @@ export function cdnBaseUrl() {
   return raw.replace(/\/+$/, '');
 }
 
+// generated (default): build the Typst resume and publish generated/<path> over assets/<path>.
 // reference: publish assets/documents/resume.pdf as committed.
-// generated: build the Typst resume and publish generated/<path> over assets/<path>.
 export function resumeSource() {
-  const raw = process.env.RESUME_SOURCE?.trim() || 'reference';
+  const raw = process.env.RESUME_SOURCE?.trim() || 'generated';
   if (raw !== 'reference' && raw !== 'generated') {
     throw new Error(
       `RESUME_SOURCE must be "reference" or "generated", got "${raw}"`,
