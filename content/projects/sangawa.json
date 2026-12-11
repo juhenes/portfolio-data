@@ -8,9 +8,8 @@
   "endDate": "2024-12",
   "summary": "Android task management app featuring real-time geolocation tracking, collaborative task lists, and live chat messaging.",
   "details": [
-    "Contributed to an Android task management mobile application built with Java and Firebase backend services.",
-    "Integrated real-time geolocation tracking using Google Maps API for location-aware task coordination.",
-    "Implemented collaborative task list sharing, user authentication, and real-time chat messaging."
+    "Contributed to an Android task management application supporting collaborative task lists, user authentication, and real-time messaging.",
+    "Integrated Google Maps API for real-time geolocation tracking and location-aware task coordination."
   ],
   "technologies": ["Java", "Firebase", "Google APIs", "Android"],
   "links": [

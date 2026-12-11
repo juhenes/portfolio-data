@@ -8,10 +8,9 @@
   "endDate": "2026-04",
   "summary": "Hybrid CNN-Transformer framework for image forgery localization using EfficientNet-B0, Swin Transformer, and forensic noise features.",
   "details": [
-    "Developed a hybrid CNN-Transformer neural network architecture for pixel-level image forgery localization.",
-    "Combined EfficientNet-B0 and Swin Transformer backbones to extract both local low-level and global semantic features.",
-    "Integrated Steganalysis Rich Model (SRM) forensic noise filters to detect high-frequency manipulation artifacts.",
-    "Evaluated model performance using PyTorch and timm frameworks across standard image forensics benchmark datasets."
+    "Developed a hybrid CNN-Transformer framework for pixel-level image forgery localization.",
+    "Combined EfficientNet-B0, Swin Transformer, and Steganalysis Rich Model (SRM) noise features to identify manipulated regions in images.",
+    "Evaluated the architecture using PyTorch and timm across standard image-forensics benchmark datasets."
   ],
   "technologies": ["Python", "PyTorch", "timm", "Pandas", "NumPy"],
   "links": [

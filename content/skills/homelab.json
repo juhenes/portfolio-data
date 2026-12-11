@@ -6,9 +6,7 @@
   "icon": "server",
   "skills": [
     "Raspberry Pi (RPi Homelab)",
-    "Docker & Containerization",
     "Tailscale Mesh VPN",
-    "Cloudflare Tunnels",
     "playit.gg Tunneling",
     "Nextcloud Self-Hosting",
     "NeoForge Minecraft Server Mgmt"

@@ -5,6 +5,10 @@
   "category": "Cybersecurity & Digital Forensics",
   "icon": "shield",
   "skills": [
+    "SSO",
+    "Zero-Trust Networking",
+    "Secret Management",
+    "Network Policies",
     "Wireshark",
     "SleuthKit",
     "File Signature Analysis",

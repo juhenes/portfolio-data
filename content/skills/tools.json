@@ -15,8 +15,10 @@
     "Terraform",
     "Terragrunt",
     "Kubernetes (EKS)",
-    "Okta / SSO",
-    "Observability"
+    "Docker",
+    "Okta",
+    "Observability (Logs, Traces, Metrics)",
+    "Cloudflare Tunnel"
   ],
   "meta": {}
 }

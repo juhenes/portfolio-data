@@ -8,11 +8,8 @@
   "endDate": "2026-07",
   "summary": "Cross-platform Flutter application for church event and birthday reminders featuring real-time FCM notifications.",
   "details": [
-    "Developed a cross-platform Flutter application for web and mobile devices.",
-    "Designed a reminder system for church events, birthdays, and other important dates.",
-    "Integrated Firebase for data storage, synchronization, and backend services.",
-    "Implemented real-time notifications and reminders to keep users informed of upcoming events and celebrations.",
-    "Built the application as an initial prototype for a future church management system."
+    "Developed a cross-platform Flutter application for managing church events, birthdays, and other important dates.",
+    "Implemented Firebase-based data storage and synchronization with real-time Firebase Cloud Messaging (FCM) notifications."
   ],
   "technologies": [
     "Flutter",

@@ -8,9 +8,8 @@
   "endDate": "2024-05",
   "summary": "Desktop application for food waste reduction and resource coordination utilizing cloud database integration with Aiven MySQL.",
   "details": [
-    "Developed a desktop application using C# ASP.NET and WinForms for food waste reduction and resource sharing.",
-    "Integrated cloud database persistence using Aiven MySQL for real-time inventory tracking and coordination.",
-    "Implemented donor-recipient matching workflows, user account management, and automated resource summary reports."
+    "Developed a C# ASP.NET and WinForms application for food waste reduction, resource sharing, and donor-recipient coordination.",
+    "Integrated Aiven MySQL for cloud-based inventory persistence and implemented user management and automated resource summary reports."
   ],
   "technologies": ["C#", "ASP.NET", "WinForms", "MySQL", "Aiven"],
   "links": [
