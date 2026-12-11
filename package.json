@@ -11,6 +11,8 @@
     "validate": "node scripts/validate.mjs",
     "build": "node scripts/build.mjs",
     "optimize": "node scripts/optimize-assets.mjs",
+    "resume": "node scripts/resume.mjs",
+    "resume:diff": "node scripts/resume-diff.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "check": "pnpm validate && pnpm format:check"

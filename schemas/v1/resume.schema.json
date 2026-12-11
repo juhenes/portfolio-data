@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://data.deogenesmaranan.dev/schemas/v1/resume.schema.json",
+  "title": "Resume selector",
+  "description": "Selects canonical entries (by id) for the generated resume, in print order. Each override key is whitelisted per section and only covers resume-only formatting.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "pages",
+    "header",
+    "education",
+    "skills",
+    "experience",
+    "projects",
+    "awards",
+    "leadership",
+    "certifications"
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "pages": {
+      "description": "Exact page count the template must produce.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "header": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contactRows"],
+      "properties": {
+        "phone": {
+          "description": "Display form of profile.phone (same digits).",
+          "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+        },
+        "contactRows": {
+          "description": "Contact lines; each key is location, phone, email, website, or a profile link type.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "$ref": "_defs.schema.json#/$defs/slug" }
+          }
+        },
+        "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "displayDate": { "$ref": "#/$defs/date" },
+              "honors": { "$ref": "#/$defs/richList" }
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "description": "Resume skill rows; every skill must exist in a content/skills category.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label", "skills"],
+        "properties": {
+          "label": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+          "skills": {
+            "type": "array",
+            "$ref": "_defs.schema.json#/$defs/stringList",
+            "minItems": 1
+          },
+          "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+        }
+      }
+    },
+    "experience": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "role": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+              "displayDate": { "$ref": "#/$defs/date" },
+              "hideCompany": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "technologies": { "$ref": "_defs.schema.json#/$defs/stringList" }
+            }
+          }
+        }
+      }
+    },
+    "awards": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "headline": {
+                "description": "Bold lead text; defaults to rank and event.",
+                "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+              },
+              "detail": {
+                "description": "Text after the separator; defaults to organizer.",
+                "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+              },
+              "displayDate": { "$ref": "#/$defs/date" }
+            }
+          }
+        }
+      }
+    },
+    "leadership": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "role": { "$ref": "_defs.schema.json#/$defs/nonEmptyString" },
+              "organization": {
+                "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+              },
+              "description": {
+                "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+              },
+              "displayDate": { "$ref": "#/$defs/date" }
+            }
+          }
+        }
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "$ref": "#/$defs/entry",
+        "properties": {
+          "override": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "name": { "$ref": "#/$defs/rich" },
+              "prefix": {
+                "description": "Prepended to the name, e.g. the issuer.",
+                "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+              },
+              "displayDate": { "$ref": "#/$defs/date" }
+            }
+          }
+        }
+      }
+    },
+    "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ref"],
+      "properties": {
+        "ref": {
+          "description": "id of an entry in the same-named content collection.",
+          "$ref": "_defs.schema.json#/$defs/slug"
+        },
+        "override": { "type": "object" },
+        "meta": { "$ref": "_defs.schema.json#/$defs/meta" }
+      }
+    },
+    "date": {
+      "description": "Display date override; an empty string hides the date.",
+      "type": "string"
+    },
+    "rich": {
+      "description": "Text where **double asterisks** mark bold runs.",
+      "$ref": "_defs.schema.json#/$defs/nonEmptyString"
+    },
+    "richList": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/rich" }
+    }
+  }
+}

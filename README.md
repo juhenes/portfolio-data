@@ -11,7 +11,11 @@ schemas/v1/<name>.schema.json     schema per singleton/collection
 schemas/v1/_defs.schema.json      shared definitions
 assets/                           optimized, committed media
 assets-src/                       raw originals (gitignored)
-scripts/                          validate, build, optimize-assets
+content/resume.json               resume selector (canonical ids + whitelisted overrides)
+templates/resume.typ              Typst resume layout
+fonts/                            Liberation Serif (OFL) for deterministic resume builds
+tests/fixtures/                   reference resume PDF for pnpm resume:diff
+scripts/                          validate, build, optimize-assets, resume
 ```
 
 ## Commands
@@ -22,9 +26,13 @@ pnpm validate   # schema + id/slug, date order, asset existence checks
 pnpm build      # writes dist/
 pnpm optimize   # assets-src/ -> assets/ (add -- --force to redo all)
 pnpm check      # validate + prettier check
+pnpm resume     # generated/documents/resume.pdf via Typst 0.15.1
+pnpm resume:diff # page-count check + text/position diff and PNGs vs the reference PDF
 ```
 
 `CDN_BASE_URL` overrides the default `https://data.deogenesmaranan.dev`.
+
+`RESUME_SOURCE=reference` (default) publishes `assets/documents/resume.pdf`; `RESUME_SOURCE=generated` builds the Typst resume and publishes it in its place. Resume builds use only `fonts/` and `SOURCE_DATE_EPOCH` (default: last commit time), so output is byte-identical across machines. `pnpm resume:diff` needs poppler-utils.
 
 ## Output
 

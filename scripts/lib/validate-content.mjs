@@ -73,6 +73,94 @@ async function exists(file) {
   }
 }
 
+const RESUME_SECTIONS = [
+  'education',
+  'experience',
+  'projects',
+  'awards',
+  'leadership',
+  'certifications',
+];
+const CONTACT_KEYS = ['location', 'phone', 'email', 'website'];
+const digits = (value) => value.replace(/\D/g, '');
+
+// Cross-document checks for content/resume.json: every ref must name an entry
+// in the same-named collection, refs are unique per section, and skills and
+// contact keys must exist in canonical content.
+function checkResume(documents) {
+  const resumeDoc = documents.find((d) => d.unit.name === 'resume');
+  if (!resumeDoc) return [];
+  const label = rel(resumeDoc.file);
+  const resume = resumeDoc.data;
+  const issues = [];
+  const ids = (unit) =>
+    new Set(
+      documents.filter((d) => d.unit.name === unit).map((d) => d.data.id),
+    );
+
+  for (const section of RESUME_SECTIONS) {
+    const known = ids(section);
+    const seen = new Set();
+    resume[section].forEach(({ ref }, i) => {
+      const at = `/${section}/${i}/ref`;
+      if (!known.has(ref)) {
+        issues.push(`${at}: "${ref}" not found in content/${section}/`);
+      }
+      if (seen.has(ref)) issues.push(`${at}: duplicate ref "${ref}"`);
+      seen.add(ref);
+    });
+  }
+
+  const skills = new Set(
+    documents
+      .filter((d) => d.unit.name === 'skills')
+      .flatMap((d) => d.data.skills),
+  );
+  resume.skills.forEach((row, i) =>
+    row.skills.forEach((skill, j) => {
+      if (!skills.has(skill)) {
+        issues.push(
+          `/skills/${i}/skills/${j}: "${skill}" not found in content/skills/`,
+        );
+      }
+    }),
+  );
+
+  const profile = documents.find((d) => d.unit.name === 'profile')?.data;
+  if (profile) {
+    const contacts = new Set([
+      ...CONTACT_KEYS.filter((k) => profile[k]),
+      ...profile.links.map((l) => l.type),
+    ]);
+    resume.header.contactRows.forEach((row, i) =>
+      row.forEach((key, j) => {
+        if (!contacts.has(key)) {
+          issues.push(
+            `/header/contactRows/${i}/${j}: "${key}" is not a profile contact or link type`,
+          );
+        }
+      }),
+    );
+    const { phone } = resume.header;
+    if (phone && digits(phone) !== digits(profile.phone ?? '')) {
+      issues.push(`/header/phone: "${phone}" does not match profile.phone`);
+    }
+  }
+
+  const walk = (value, at) => {
+    if (typeof value === 'string') {
+      if (value.split('**').length % 2 === 0) {
+        issues.push(`${at}: unbalanced ** bold markers`);
+      }
+    } else if (value && typeof value === 'object') {
+      for (const [k, v] of Object.entries(value)) walk(v, `${at}/${k}`);
+    }
+  };
+  walk(resume, '');
+
+  return issues.map((msg) => `${label} ${msg}`);
+}
+
 /**
  * Discovers, parses, and validates all content.
  * Returns { units, documents, errors, warnings }, where each document is
@@ -140,6 +228,8 @@ export async function validateContent() {
       }
     }
   }
+
+  errors.push(...checkResume(documents));
 
   for (const file of await listFiles(ASSETS_DIR)) {
     const assetPath = toPosix(path.relative(ASSETS_DIR, file));

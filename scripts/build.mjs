@@ -3,20 +3,31 @@
 //   v1/portfolio.json, v1/<name>.json, v1/manifest.json, llms.txt,
 //   assets/<path>.<hash>.<ext>, static/<stable path>, schemas/v1/*, _headers
 import { createHash } from 'node:crypto';
-import { copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import {
+  access,
+  copyFile,
+  cp,
+  mkdir,
+  readFile,
+  rm,
+  writeFile,
+} from 'node:fs/promises';
 import path from 'node:path';
 import {
   ASSETS_DIR,
   DIST_DIR,
+  GENERATED_DIR,
   SCHEMA_DIR,
   SCHEMA_VERSION,
   SCHEMA_VERSION_DIR,
   STABLE_ASSET_PREFIXES,
   cdnBaseUrl,
+  resumeSource,
 } from './lib/config.mjs';
 import { sortDate } from './lib/dates.mjs';
 import { ROOT, listFiles, toPosix } from './lib/fs.mjs';
 import { renderLlms } from './lib/llms.mjs';
+import { buildResume } from './lib/resume.mjs';
 import { report, validateContent } from './lib/validate-content.mjs';
 
 const sha256 = (buf) => createHash('sha256').update(buf).digest('hex');
@@ -41,10 +52,19 @@ function compareItems(a, b) {
   return a.id.localeCompare(b.id);
 }
 
-async function publishAssets(baseUrl) {
+const exists = (file) =>
+  access(file).then(
+    () => true,
+    () => false,
+  );
+
+// With overlay, generated/<path> replaces assets/<path> when both exist.
+async function publishAssets(baseUrl, { overlay = false } = {}) {
   const map = {};
-  for (const file of await listFiles(ASSETS_DIR)) {
-    const rel = toPosix(path.relative(ASSETS_DIR, file));
+  for (const source of await listFiles(ASSETS_DIR)) {
+    const rel = toPosix(path.relative(ASSETS_DIR, source));
+    const generated = path.join(GENERATED_DIR, rel);
+    const file = overlay && (await exists(generated)) ? generated : source;
     const hash = sha256(await readFile(file)).slice(0, 8);
     const ext = path.extname(rel);
     const hashedRel = `${rel.slice(0, -ext.length)}.${hash}${ext}`;
@@ -120,6 +140,8 @@ async function main() {
   if (result.errors.length) process.exit(1);
 
   const baseUrl = cdnBaseUrl();
+  const resume = resumeSource();
+  if (resume === 'generated') await buildResume(result.documents);
   const { version } = JSON.parse(
     await readFile(path.join(ROOT, 'package.json'), 'utf8'),
   );
@@ -127,7 +149,9 @@ async function main() {
   await rm(DIST_DIR, { recursive: true, force: true });
   await mkdir(DIST_DIR, { recursive: true });
 
-  const assetUrls = await publishAssets(baseUrl);
+  const assetUrls = await publishAssets(baseUrl, {
+    overlay: resume === 'generated',
+  });
   const data = assembleData(result.units, result.documents, assetUrls);
 
   const vdir = SCHEMA_VERSION_DIR;
@@ -173,7 +197,7 @@ async function main() {
   await writeFile(path.join(DIST_DIR, '_redirects'), REDIRECTS);
 
   console.log(
-    `built dist/ (${Object.keys(collections).length} units, ${Object.keys(assetUrls).length} assets, hash ${sha256(portfolioBody).slice(0, 12)})`,
+    `built dist/ (${Object.keys(collections).length} units, ${Object.keys(assetUrls).length} assets, resume ${resume}, hash ${sha256(portfolioBody).slice(0, 12)})`,
   );
 }
 

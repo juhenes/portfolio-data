@@ -1,0 +1,219 @@
+{
+  "$schema": "../schemas/v1/resume.schema.json",
+  "pages": 2,
+  "header": {
+    "phone": "+63968-497-0419",
+    "contactRows": [
+      ["location", "phone", "email", "linkedin"],
+      ["github", "leetcode", "ctftime", "website"]
+    ]
+  },
+  "education": [
+    {
+      "ref": "batstateu",
+      "override": {
+        "honors": [
+          "**Cum Laude** (GWA: 1.46) | **DOST JLSS Scholar** (Junior Level Science Scholarship)"
+        ]
+      }
+    }
+  ],
+  "skills": [
+    {
+      "label": "Cloud, DevOps & IaC",
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Terragrunt",
+        "Kubernetes (EKS)",
+        "Docker",
+        "CI/CD",
+        "Linux",
+        "Git",
+        "Cloudflare Tunnel",
+        "Observability (Logs, Traces, Metrics)"
+      ]
+    },
+    {
+      "label": "Security & Forensics",
+      "skills": [
+        "SSO",
+        "Zero-Trust Networking",
+        "Secret Management",
+        "Network Policies",
+        "Vulnerability Assessment",
+        "Log Analysis",
+        "Wireshark",
+        "SleuthKit",
+        "Steganography"
+      ]
+    },
+    {
+      "label": "Languages",
+      "skills": ["Python", "C#", "Java", "JavaScript", "PHP", "Dart"]
+    },
+    {
+      "label": "Frameworks & Platforms",
+      "skills": [
+        "FastAPI",
+        "Laravel",
+        "React",
+        "Flask",
+        "Express.js",
+        "ASP.NET",
+        "Android (Java)",
+        "Unity2D",
+        "WinForms",
+        "Godot"
+      ]
+    },
+    {
+      "label": "Databases",
+      "skills": ["PostgreSQL", "MySQL", "MongoDB", "SQLite", "Firebase"]
+    },
+    {
+      "label": "Concepts & Tools",
+      "skills": [
+        "Secure SDLC",
+        "REST APIs",
+        "OOP",
+        "MVC",
+        "Agile Development",
+        "Software Testing",
+        "Real-Time Systems",
+        "UI/UX",
+        "HCI",
+        "Figma"
+      ]
+    }
+  ],
+  "experience": [
+    { "ref": "devsecops-cadet" },
+    { "ref": "freelance", "override": { "hideCompany": true } },
+    {
+      "ref": "caist",
+      "override": {
+        "role": "Front-End Developer and UI/UX Designer",
+        "displayDate": "2025"
+      }
+    },
+    { "ref": "gocreate" }
+  ],
+  "projects": [
+    {
+      "ref": "the-avenue",
+      "override": {
+        "technologies": [
+          "Flutter",
+          "Dart",
+          "Firebase",
+          "Firebase Cloud Messaging"
+        ]
+      }
+    },
+    { "ref": "ngiml" },
+    { "ref": "calcclash" },
+    {
+      "ref": "sangawa",
+      "override": { "technologies": ["Java", "Firebase", "Google APIs"] }
+    },
+    { "ref": "kainmunity" }
+  ],
+  "awards": [
+    {
+      "ref": "ctftime-ph-2025",
+      "override": {
+        "headline": "Rank 3 Philippines 2025 CTFTime",
+        "detail": "CTFtime 2025 Official Country Standings"
+      }
+    },
+    { "ref": "v1tctf-2026" },
+    { "ref": "technofusion-2026" },
+    { "ref": "lactf-2026" },
+    { "ref": "knightctf-2026" },
+    { "ref": "uoftctf-2026" },
+    {
+      "ref": "codechum-group-stage-2025",
+      "override": {
+        "headline": "2nd Place, Group Stage",
+        "detail": "CodeChum National Programming Challenge"
+      }
+    },
+    { "ref": "buckeyectf-2025" },
+    { "ref": "v1tctf-2025" },
+    { "ref": "deadface-2025" },
+    {
+      "ref": "codechum-finals-2024",
+      "override": {
+        "headline": "5th Place, Grand Finals",
+        "detail": "CodeChum National Programming Challenge"
+      }
+    },
+    {
+      "ref": "codechum-group-stage-2024",
+      "override": {
+        "headline": "2nd Place, Group Stage",
+        "detail": "CodeChum National Programming Challenge"
+      }
+    },
+    { "ref": "ironctf-2024" },
+    { "ref": "patriotctf-2024" },
+    {
+      "ref": "palasscpan-2024",
+      "override": {
+        "headline": "Grand Finalist, PalaSSCpan",
+        "detail": "World Engineering Day, Batangas State University TNEU"
+      }
+    }
+  ],
+  "leadership": [
+    {
+      "ref": "lgtm-cofounder",
+      "override": {
+        "description": "Independent tech community for BatStateU CS/IT students & alumni, organizing workshops, projects, and recreational events."
+      }
+    },
+    { "ref": "technofusion-2025" },
+    {
+      "ref": "script-2024",
+      "override": {
+        "role": "Head, Cyber Security",
+        "organization": "Student Coders for Resourceful and Innovative Programming Techniques",
+        "displayDate": "AY 2024–2025"
+      }
+    }
+  ],
+  "certifications": [
+    {
+      "ref": "csc-professional",
+      "override": {
+        "name": "**Civil Service Eligibility** (Professional), Rating: **90.96**",
+        "displayDate": ""
+      }
+    },
+    {
+      "ref": "okta-workforce-identity-presales",
+      "override": {
+        "name": "Okta Workforce Identity (OWI) Presales Accreditation"
+      }
+    },
+    { "ref": "palo-alto-secops-fundamentals" },
+    { "ref": "palo-alto-cloud-security-fundamentals" },
+    {
+      "ref": "thinkcloudly-aws-cloud",
+      "override": { "prefix": "Thinkcloudly" }
+    },
+    { "ref": "mongodb-python-developer" },
+    {
+      "ref": "educative-software-design-patterns",
+      "override": { "prefix": "Educative" }
+    },
+    { "ref": "asean-dse-2026" },
+    { "ref": "cisco-junior-cybersecurity-analyst" },
+    { "ref": "cisco-cyber-threat-management" },
+    { "ref": "cisco-intro-cybersecurity" },
+    { "ref": "cisco-hardware-basics" },
+    { "ref": "cisco-ccna-itn" }
+  ],
+  "meta": {}
+}

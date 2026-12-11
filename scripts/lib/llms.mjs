@@ -86,6 +86,9 @@ function renderGeneric(items) {
   );
 }
 
+// Units that are not portfolio content (resume is a selector over other units).
+const SKIP = new Set(['resume']);
+
 // Preferred reading order; unknown collections are appended alphabetically.
 const SECTION_ORDER = [
   'education',
@@ -147,13 +150,15 @@ export function renderLlms(data, { baseUrl }) {
   const { profile, ...rest } = data;
   const lines = profile ? renderProfile(profile) : ['# Portfolio', ''];
 
-  const names = Object.keys(rest).sort((a, b) => {
-    const ia = SECTION_ORDER.indexOf(a);
-    const ib = SECTION_ORDER.indexOf(b);
-    if (ia !== -1 || ib !== -1)
-      return (ia === -1 ? Infinity : ia) - (ib === -1 ? Infinity : ib);
-    return a.localeCompare(b);
-  });
+  const names = Object.keys(rest)
+    .filter((name) => !SKIP.has(name))
+    .sort((a, b) => {
+      const ia = SECTION_ORDER.indexOf(a);
+      const ib = SECTION_ORDER.indexOf(b);
+      if (ia !== -1 || ib !== -1)
+        return (ia === -1 ? Infinity : ia) - (ib === -1 ? Infinity : ib);
+      return a.localeCompare(b);
+    });
 
   for (const name of names) {
     const value = rest[name];
