@@ -1,0 +1,66 @@
+{
+  "$schema": "../../schemas/v1/projects.schema.json",
+  "id": "swarm",
+  "title": "Smart Waste Alert and Route Monitoring System (SWARM)",
+  "role": "Sole Developer",
+  "startDate": "2026-10",
+  "endDate": "2026-11",
+  "summary": "Waste collection coordination prototype with a Flutter mobile app for residents and drivers and a React web portal for dispatchers and administrators.",
+  "details": [
+    "Developed a municipality-configurable waste collection platform with role-based Flutter mobile and React/Vite web applications on a Supabase backend.",
+    "Built resident features for collection schedules, notifications, live truck tracking, pinned issue reports with photos, and service ratings.",
+    "Implemented driver GPS tracking, assigned and roaming collection workflows, and incident reporting, with truck routing from a self-hosted OpenRouteService engine.",
+    "Modeled service areas and routes with PostgreSQL and PostGIS, enforced role access in backend policies, and published signed Android releases through Cloudflare R2."
+  ],
+  "technologies": [
+    "Flutter",
+    "Dart",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Tailwind CSS",
+    "Leaflet",
+    "Supabase",
+    "PostgreSQL",
+    "PostGIS",
+    "Firebase Cloud Messaging (FCM)",
+    "OpenRouteService",
+    "Cloudflare Pages",
+    "Cloudflare R2",
+    "Terraform",
+    "GitHub Actions"
+  ],
+  "links": [
+    {
+      "type": "demo",
+      "url": "https://swarm.daedalabs.tech/",
+      "label": "Download Page",
+      "icon": "android"
+    },
+    {
+      "type": "demo",
+      "url": "https://swarm.daedalabs.tech/demo/",
+      "label": "Interactive Demo",
+      "icon": "external-link"
+    }
+  ],
+  "featured": true,
+  "highlights": [
+    {
+      "title": "Platforms",
+      "detail": "Flutter Mobile & React Web Portal",
+      "icon": "flutter"
+    },
+    {
+      "title": "Roles",
+      "detail": "Residents, Drivers, Dispatchers & Admins",
+      "icon": "users"
+    },
+    {
+      "title": "Backend",
+      "detail": "Supabase, PostgreSQL & PostGIS",
+      "icon": "layers"
+    }
+  ],
+  "meta": {}
+}
